@@ -1,0 +1,51 @@
+.product-page {
+  padding: 20px;
+}
+
+.cart-info {
+  font-size: 20px;
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.category-section {
+  margin-bottom: 40px;
+}
+
+.plants-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.plant-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 200px;
+  text-align: center;
+  border-radius: 8px;
+  background-color: #f8f8f8;
+}
+
+.plant-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.plant-card button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.plant-card button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}

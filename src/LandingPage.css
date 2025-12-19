@@ -1,0 +1,43 @@
+.landing-page {
+  height: 100vh;
+  width: 100%;
+  background-image: url('assets/pexels-ahmedmuntasir-912050.jpg'); /* Replace with your own */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.5); /* dark overlay for readability */
+  padding: 50px;
+  text-align: center;
+  border-radius: 10px;
+  color: white;
+}
+
+.company-name {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.company-desc {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.get-started-btn {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #00bcd4;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.get-started-btn:hover {
+  background-color: #0097a7;
+}
